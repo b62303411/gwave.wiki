@@ -19,3 +19,9 @@ Binormal
 ![math-20221206 (1)](https://user-images.githubusercontent.com/17011078/205943363-d736abe2-e4e1-43d5-a203-6698084afd50.svg)
 
 ![image](https://user-images.githubusercontent.com/17011078/205931389-bdb89e8a-51b1-456d-84e0-5f7355a7ebf9.png)
+
+
+Found the issue, but now that the formula is properly applied, the texture now seems to be failing.
+
+![unknown_2022 12 06-10 00](https://user-images.githubusercontent.com/17011078/205948059-6914f47f-12b3-4be1-bc2d-29443dd8b6d6.png)
+

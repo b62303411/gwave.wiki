@@ -35,12 +35,15 @@ When viewed from above, everything looks ok, but when looking at a steeper angle
 and when applying the texture, everything goes to black, which leads me to believe that there is an error with the y components of the equations.
 
 ## Normal From Height
+### View From Above
 ![unknown_2022 12 06-11 31](https://user-images.githubusercontent.com/17011078/205968756-86d3e817-3a8c-4d2b-8e76-7a56f741cc21.png)
+### View From Horizontal view
+![unknown_2022 12 06-11 43](https://user-images.githubusercontent.com/17011078/205971758-6e41e074-965c-4d48-b84b-0e603a7b4aab.png)
 
 ## Multiple waves, normal from the graph, no tangent. 
 ### View From Above
 ![unknown_2022 12 06-11 25](https://user-images.githubusercontent.com/17011078/205967777-59e0ac23-c062-46f4-ada3-9c03dbe2d9b3.png)
-### View From Horizontal view
+### View From a Horizontal view
 ![unknown_2022 12 06-11 36](https://user-images.githubusercontent.com/17011078/205970362-9f99c059-ac34-44a3-ac8b-efc75c1d972a.png)
 
 ## Tangent experiment

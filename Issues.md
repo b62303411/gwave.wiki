@@ -27,3 +27,6 @@ Found the issue, but now that the formula is properly applied, the texture now s
 
 When viewed from above, everything looks ok, but when looking at a steeper angle, there is a strange clipping,  the behavior is the same regardless of the wave alignment z - x; the difference between the two was fixed when addressing the error in the binormal graph.
 
+![unknown_2022 12 06-10 09](https://user-images.githubusercontent.com/17011078/205949675-a9e7c0ea-bb3f-4ae5-8fee-a77d2bb1ef14.png)
+
+

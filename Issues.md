@@ -17,8 +17,7 @@ The resulting normals on the z-axis are as if the z-plane was completely flat.
 
 ## Binormal
 
-## Multiple waves, normal from graph, no tangent. 
-![image](https://user-images.githubusercontent.com/17011078/205967289-3b8ed644-01ec-40fe-aac2-517961b5041b.png)
+
 
 ![math-20221206 (1)](https://user-images.githubusercontent.com/17011078/205943363-d736abe2-e4e1-43d5-a203-6698084afd50.svg)
 
@@ -36,3 +35,6 @@ When viewed from above, everything looks ok, but when looking at a steeper angle
 and when applying the texture, everything goes to black, which leads me to believe that there is an error with the y components of the equations.
 
 ## Normal From Height
+
+## Multiple waves, normal from graph, no tangent. 
+![image](https://user-images.githubusercontent.com/17011078/205967289-3b8ed644-01ec-40fe-aac2-517961b5041b.png)

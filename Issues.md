@@ -16,4 +16,6 @@ Tangent
 ![image](https://user-images.githubusercontent.com/17011078/205930850-a583b932-90e5-4c44-bf94-f1342ee96f49.png)
 
 Binormal
+![math-20221206 (1)](https://user-images.githubusercontent.com/17011078/205943363-d736abe2-e4e1-43d5-a203-6698084afd50.svg)
+
 ![image](https://user-images.githubusercontent.com/17011078/205931389-bdb89e8a-51b1-456d-84e0-5f7355a7ebf9.png)

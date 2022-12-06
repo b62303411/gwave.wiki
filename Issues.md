@@ -68,7 +68,7 @@ void Unity_NormalFromHeight_Tangent(float In, out float3 Out)
     inToNormal.y *= -1.0;
     Out = normalize((d * TangentMatrix[2].xyz) - inToNormal);
     Out = TransformWorldToTangent(Out, TangentMatrix);
-}
+}`
 ### Normal from height World
 void Unity_NormalFromHeight_World(float In, out float3 Out)
 {

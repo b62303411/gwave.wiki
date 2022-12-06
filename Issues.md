@@ -37,6 +37,7 @@ and when applying the texture, everything goes to black, which leads me to belie
 ## Normal From Height
 
 ## Multiple waves, normal from graph, no tangent. 
+![unknown_2022 12 06-11 31](https://user-images.githubusercontent.com/17011078/205968756-86d3e817-3a8c-4d2b-8e76-7a56f741cc21.png)
 
 ![unknown_2022 12 06-11 25](https://user-images.githubusercontent.com/17011078/205967777-59e0ac23-c062-46f4-ada3-9c03dbe2d9b3.png)
 ## Tangent experiment

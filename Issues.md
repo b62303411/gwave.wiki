@@ -31,4 +31,4 @@ When viewed from above, everything looks ok, but when looking at a steeper angle
 
 and when applying the texture, everything goes to black, which leads me to believe that there is an error with the y components of the equations.
 
-Normal From Height
+## Normal From Height

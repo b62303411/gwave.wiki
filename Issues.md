@@ -48,3 +48,9 @@ and when applying the texture, everything goes to black, which leads me to belie
 
 ## Tangent experiment
 ![image](https://user-images.githubusercontent.com/17011078/205967289-3b8ed644-01ec-40fe-aac2-517961b5041b.png)
+
+
+## Derive normal from Height vs Formula.
+
+There is a discrepancy expected between eh two results. The discreet approximation relies on the geometry calculation over discreet data of the vertices.
+The equation derivatives should provide exact results how. Ever im not 100% confident in my results due to the strange white patch. 

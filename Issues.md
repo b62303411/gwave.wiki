@@ -81,3 +81,4 @@ void Unity_NormalFromHeight_World(float In, out float3 Out)
     inToNormal.y *= -1.0;
     Out = normalize((d * TangentMatrix[2].xyz) - inToNormal);
 }
+https://docs.unity3d.com/Packages/com.unity.shadergraph@6.9/manual/Normal-From-Height-Node.html

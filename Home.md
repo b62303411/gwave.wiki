@@ -1,7 +1,11 @@
 Welcome to the gwave wiki!
 ![image](https://user-images.githubusercontent.com/17011078/205530164-a02cc802-97bd-41f2-8af7-cd9006316c6e.png)
 
-https://www.youtube.com/watch?v=vkhJtMSiJFo
+First iteration seems to have still some difficulties with the normals:https://www.youtube.com/watch?v=vkhJtMSiJFo
+
+Decomposing the problem layer by layer to see that everything works. 
+
+https://youtu.be/ZD90-exFzBc
 
 ![image](https://user-images.githubusercontent.com/17011078/205529583-7b7b2dbb-58b8-4f3f-bdcb-09f4a7ac48b6.png)
 

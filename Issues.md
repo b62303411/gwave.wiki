@@ -12,3 +12,6 @@ The resulting normals on the z-axis are as if the z-plane was completely flat.
 
 Tangent
 ![image](https://user-images.githubusercontent.com/17011078/205930850-a583b932-90e5-4c44-bf94-f1342ee96f49.png)
+
+Binormal
+![image](https://user-images.githubusercontent.com/17011078/205931389-bdb89e8a-51b1-456d-84e0-5f7355a7ebf9.png)

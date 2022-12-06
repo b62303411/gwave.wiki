@@ -29,4 +29,4 @@ When viewed from above, everything looks ok, but when looking at a steeper angle
 
 ![unknown_2022 12 06-10 09](https://user-images.githubusercontent.com/17011078/205949675-a9e7c0ea-bb3f-4ae5-8fee-a77d2bb1ef14.png)
 
-
+and when applying the texture, everything goes to black, which leads me to believe that there is an error with the y components of the equations.

@@ -82,3 +82,14 @@ void Unity_NormalFromHeight_World(float In, out float3 Out)
     Out = normalize((d * TangentMatrix[2].xyz) - inToNormal);
 }
 https://docs.unity3d.com/Packages/com.unity.shadergraph@6.9/manual/Normal-From-Height-Node.html
+
+## SSR ( Screen Reflection ) 
+### ON
+![unknown_2022 12 06-12 43](https://user-images.githubusercontent.com/17011078/205985759-e166d321-db3a-49b2-aade-8b8bfce95559.png)
+### OFf
+![unknown_2022 12 06-12 41](https://user-images.githubusercontent.com/17011078/205985835-b2dc71ce-795a-4585-a709-00b640926078.png)
+
+
+## Height VS Derivatives
+![unknown_2022 12 06-12 50](https://user-images.githubusercontent.com/17011078/205985694-7b52ebb7-74f6-46c7-83e4-df47a95616ab.png)
+![unknown_2022 12 06-12 51](https://user-images.githubusercontent.com/17011078/205985717-46f90a19-c5e5-46ff-abd0-7da4a256a3b5.png)

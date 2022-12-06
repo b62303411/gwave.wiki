@@ -11,9 +11,8 @@ However, when aligned along the z-axis.  The normal seems completely broken.
 The resulting normals on the z-axis are as if the z-plane was completely flat. 
 
 Tangent
-tx = -d.x⋅d.x⋅s⋅cos(theta)
-ty = d.x⋅s⋅sin(theta)
-tz = -d.x⋅d.z⋅s.cos(theta)
+![math-20221206](https://user-images.githubusercontent.com/17011078/205942357-e0dc2569-96b7-42ee-a383-82aae41b8878.svg)
+
 ![image](https://user-images.githubusercontent.com/17011078/205930850-a583b932-90e5-4c44-bf94-f1342ee96f49.png)
 
 Binormal

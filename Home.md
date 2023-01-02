@@ -3,9 +3,19 @@ Welcome to the gwave wiki!
 
 First iteration seems to have still some difficulties with the normals:https://www.youtube.com/watch?v=vkhJtMSiJFo
 
+Gerstner waves
+• X = Px − Kx
+Km ∗ a ∗ sin(θ)
+• Y = a ∗ cos(θ)
+• Z = Px − Kx
+Km ∗ a ∗ sin(θ)
+1
+
+
 Decomposing the problem layer by layer to see that everything works. 
 
 https://youtu.be/ZD90-exFzBc
+
 
 ![image](https://user-images.githubusercontent.com/17011078/205529583-7b7b2dbb-58b8-4f3f-bdcb-09f4a7ac48b6.png)
 

@@ -14,7 +14,8 @@ Displacement equation are as follow,  x,y,z dispacement are a function of x,z an
 ![image](https://user-images.githubusercontent.com/17011078/210258541-b9ef93fc-dd5f-4fe4-98d6-5f9f980a659d.png)
 
 Partial derivatives
-![image](https://user-images.githubusercontent.com/17011078/210254435-b37d3cc2-8500-4f59-a93b-91c757ced0d4.png)
+
+![image](https://user-images.githubusercontent.com/17011078/210258847-18e52cbc-e157-4ec1-88ee-b25b2d69480a.png)
 
 
 Decomposing the problem layer by layer to see that everything works. 

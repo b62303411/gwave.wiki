@@ -8,7 +8,7 @@ Gerstner waves
 ***
 Position x,z is used as parameter:
 ![image](https://user-images.githubusercontent.com/17011078/210258327-9d04aaa2-d65d-4bb2-b010-18f449dc36ed.png)
-
+Displacement equation are as follow,  x,y,z dispacement are a function of x,z and time. 
 ![image](https://user-images.githubusercontent.com/17011078/210258442-2162a562-f5b9-4903-b2ad-5277c8e77fab.png)
 
 ![image](https://user-images.githubusercontent.com/17011078/210258541-b9ef93fc-dd5f-4fe4-98d6-5f9f980a659d.png)

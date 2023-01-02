@@ -5,6 +5,8 @@ First iteration seems to have still some difficulties with the normals:https://w
 
 Gerstner waves
 ![image](https://user-images.githubusercontent.com/17011078/210246270-60eeadde-89d9-48b2-826d-53f10414f107.png)
+Partial derivatives
+![image](https://user-images.githubusercontent.com/17011078/210254435-b37d3cc2-8500-4f59-a93b-91c757ced0d4.png)
 
 
 Decomposing the problem layer by layer to see that everything works. 

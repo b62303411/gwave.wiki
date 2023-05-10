@@ -1,38 +1,43 @@
-Welcome to the gwave wiki!
-![image](https://user-images.githubusercontent.com/17011078/205530164-a02cc802-97bd-41f2-8af7-cd9006316c6e.png)
+Welcome to the Gwave Wiki!
+This wiki is dedicated to the study and implementation of Gerstner waves, a mathematical model used to represent the movement of waves on a water surface.
 
-Latest Demo: 2023:
-https://youtu.be/fLEvjKEhIDg
+Gwave Image
+Latest Gwave Demo: 2023. Click [here](https://youtu.be/fLEvjKEhIDg) to view.
 
-***
+Early Iterations
+In our first iteration, we encountered some difficulties with normals. Watch the early demo [here](https://www.youtube.com/watch?v=vkhJtMSiJFo).
 
+Understanding Gerstner Waves
+Gerstner waves utilize the position (x,z) as parameters:
 
-First iteration seems to have still some difficulties with the normals:https://www.youtube.com/watch?v=vkhJtMSiJFo
+Position Parameters
+Figure 1: Position parameters x and z in Gerstner Waves.
 
-Gerstner waves
+The displacement equations are as follows, where x, y, and z displacements are functions of x, z, and time:
 
-***
-Position x,z is used as parameter:
-![image](https://user-images.githubusercontent.com/17011078/210258327-9d04aaa2-d65d-4bb2-b010-18f449dc36ed.png)
-Displacement equation are as follow,  x,y,z dispacement are a function of x,z and time. 
-![image](https://user-images.githubusercontent.com/17011078/210258442-2162a562-f5b9-4903-b2ad-5277c8e77fab.png)
+Displacement Equation
+Figure 2: Displacement equations for Gerstner Waves.
 
-![image](https://user-images.githubusercontent.com/17011078/210258541-b9ef93fc-dd5f-4fe4-98d6-5f9f980a659d.png)
+The full equation visualized:
 
-Partial derivatives
+Full Equation
+Figure 3: Visualization of the Gerstner Waves equation.
 
-![image](https://user-images.githubusercontent.com/17011078/210266930-091a42ad-5765-4a73-bfc7-b3941b83cffa.png)
+Partial Derivatives
+The following image represents the partial derivatives of the Gerstner Waves equation:
 
+Partial Derivatives
+Figure 4: Partial derivatives of the Gerstner Waves equation.
 
-Decomposing the problem layer by layer to see that everything works. 
+Decomposing the Problem
+To better understand and solve the challenges, we decided to decompose the problem layer by layer. You can view our progress [here](https://youtu.be/ZD90-exFzBc).
 
-https://youtu.be/ZD90-exFzBc
+Visualization of Layers
+First Layer
+Figure 5: First layer of the Gerstner Waves model.
 
-
-![image](https://user-images.githubusercontent.com/17011078/205529583-7b7b2dbb-58b8-4f3f-bdcb-09f4a7ac48b6.png)
-
-
-![image](https://user-images.githubusercontent.com/17011078/205531152-c277f328-cba1-4766-ac0f-c8452cbf36d4.png)
+Second Layer
+Figure 6: Second layer of the Gerstner Waves model.
 
 ![image](https://user-images.githubusercontent.com/17011078/205531871-cc2c4ce3-b762-4a1b-bf48-478936c66b12.png)
 

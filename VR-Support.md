@@ -1,0 +1,1 @@
+I will add all the features here and problems i had developing the vr aspect. 

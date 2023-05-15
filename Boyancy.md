@@ -1,0 +1,11 @@
+Water viscosity and surface tension play a key role in how objects interact with water, especially at the water's surface. When a boat is in water, it experiences a damping force due to the water's viscosity, which can be modelled as a drag force proportional to the velocity of the boat. This damping force can help to mitigate the bouncing behavior you're observing.
+
+Here are a few possible ways to adjust your script to better simulate water viscosity:
+
+Add a damping force to the Rigidbody: You can add a damping force to the rigidbody to simulate the effect of water viscosity. This can be done in the FixedUpdate method. The damping force can be calculated as a proportion of the velocity of the rigidbody, with the proportionality constant acting as the viscosity coefficient. For example:
+
+Adjust the drag coefficient based on velocity: In real fluid dynamics, the drag coefficient isn't a constant—it varies with the speed of the object moving through the fluid. At very low speeds, the drag coefficient is higher (due to viscous forces), and it decreases as the speed increases, before increasing again at high speeds (due to compressibility effects). You could implement a similar effect by adjusting the drag coefficient based on the speed of the rigidbody. This might involve using a lookup table or a mathematical function to calculate the drag coefficient from the speed.
+
+Add a buoyancy force: If you haven't already, you could add a buoyancy force to the rigidbody to simulate the upward force exerted by the water. This is typically done by calculating the volume of the object that's under the water and applying an upward force proportional to this volume. The proportionality constant is the density of the water multiplied by the acceleration due to gravity.
+
+Use a physics material: Unity allows you to specify a physics material for a collider. This material can have properties such as friction and bounciness, which affect how the object interacts with other objects. For a boat in water, you would typically want a low bounciness to simulate the damping effect of the water.

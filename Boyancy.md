@@ -14,3 +14,4 @@ Use a physics material: Unity allows you to specify a physics material for a col
 ### 1 Probe plane:
 I create a plane that will be a mesh collider in order to simulate the same effect has the wave
 ![image](https://github.com/b62303411/gwave/assets/17011078/6dd008de-238d-4b46-9395-bbb882a931ce)
+Use a simplified mesh for the collider: Instead of using the same mesh for the visual representation of the water and the physics calculations, you could use a simplified version of the mesh for the collider. This could have fewer vertices, making the physics calculations less expensive.

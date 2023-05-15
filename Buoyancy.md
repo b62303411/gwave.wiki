@@ -19,3 +19,5 @@ I create a plane that will be a mesh collider in order to simulate the same effe
 ![image](https://github.com/b62303411/gwave/assets/17011078/6dd008de-238d-4b46-9395-bbb882a931ce)
 Use a simplified mesh for the collider: Instead of using the same mesh for the visual representation of the water and the physics calculations, you could use a simplified version of the mesh for the collider. This could have fewer vertices, making the physics calculations less expensive.
 Im also considering using a much simpler plane for collision but then using some tessellation technique gaining precision. I would like to avoid having to create plane that follow each ship around and would rather have some form of kd-tree generative plane for each floating body. Something to explore..
+
+To calulate the buyancy, i ray cast updward from the center of each box collider.  The point that hit the mesh collider is used as a reference point of how much we are submerged, then a proportion of the box is calculated to approximate the volume being displaced and from there a simple achimed force is calculated, from there we apply the force. 

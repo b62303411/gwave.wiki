@@ -11,6 +11,9 @@ Add a buoyancy force: If you haven't already, you could add a buoyancy force to 
 Use a physics material: Unity allows you to specify a physics material for a collider. This material can have properties such as friction and bounciness, which affect how the object interacts with other objects. For a boat in water, you would typically want a low bounciness to simulate the damping effect of the water.
 
 ## Techniques:
+### 6 Box collider 
+![image](https://github.com/b62303411/gwave/assets/17011078/02d61b99-a58a-46c3-a69a-8203f18ab921)
+The box collider is used by the rigid body to calculate the center of mass.
 ### 1 Probe plane:
 I create a plane that will be a mesh collider in order to simulate the same effect has the wave
 ![image](https://github.com/b62303411/gwave/assets/17011078/6dd008de-238d-4b46-9395-bbb882a931ce)

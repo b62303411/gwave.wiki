@@ -20,6 +20,6 @@ I create a plane that will be a mesh collider in order to simulate the same effe
 Use a simplified mesh for the collider: Instead of using the same mesh for the visual representation of the water and the physics calculations, you could use a simplified version of the mesh for the collider. This could have fewer vertices, making the physics calculations less expensive.
 I'm also considering using a much simpler plane for the collision but then using some tessellation techniques to gain precision. I would like to avoid having to create a plane that follows each ship around and would rather have some form of Kd-tree generative plane for each floating body. Something to explore..
 
-https://studio.youtube.com/video/xx8yDXpeiz8/edit
+https://youtu.be/xx8yDXpeiz8
 
 To calculate the buoyancy, a ray is cast upward from the center of each box collider.  The point that hits the mesh collider is used as a reference point of how much we are submerged, then a proportion of the box is calculated to approximate the volume being displaced, and from there a simple Archimed force is calculated, there we apply the force. 

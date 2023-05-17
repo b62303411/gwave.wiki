@@ -1,4 +1,6 @@
 
-## Fixed teslation from point of view of the player.
+## Fixed tessellation from the point of view of the player.
 
-One of the approach is to only create water around the camera point of view.
+One of the approaches is to only create water around the camera's point of view.
+![image](https://github.com/b62303411/gwave/assets/17011078/5276a755-bfa0-4988-ab34-73776c9be60a)
+
